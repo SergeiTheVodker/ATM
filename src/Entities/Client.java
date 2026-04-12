@@ -11,4 +11,11 @@ public class Client implements iUser {
     private Integer age;
     private String address1;
     private ArrayList<UUID> accountNumber;
+
+    public Client(String name, Integer age, String address1){
+        this.userId = UUID.randomUUID();
+        this.name = name;
+        this.age = age;
+        this.address1 = address1;
+    }
 }
